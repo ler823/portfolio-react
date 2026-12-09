@@ -8,10 +8,7 @@
       name="description"
       content="Luis Enrique Reyes is a frontend developer who builds with HTML, CSS, JavaScript and React, with a focus on friendly, easy-to-use interfaces."
     />
-    <link
-      rel="canonical"
-      href="https://www.luisreyes.dev/"
-    />
+    <link rel="canonical" href="https://www.luisreyes.dev/" />
     <meta name="theme-color" content="#1e4d2b" />
     <link
       rel="icon"
@@ -20,10 +17,7 @@
 
     <!-- Link previews (LinkedIn, Slack, iMessage, etc.) -->
     <meta property="og:type" content="website" />
-    <meta
-      property="og:url"
-      content="https://www.luisreyes.dev/"
-    />
+    <meta property="og:url" content="https://www.luisreyes.dev/" />
     <meta
       property="og:title"
       content="Luis Enrique Reyes - Frontend Developer"
@@ -39,17 +33,19 @@
     <meta property="og:image:width" content="1720" />
     <meta property="og:image:height" content="880" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Ballet&family=Inter:wght@400;600&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="fonts/inter-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <link rel="stylesheet" href="styles.css" />
     <script src="app.js" defer></script>
   </head>
   <body>
-    <nav class="nav">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <nav class="nav" aria-label="Main">
       <button
         class="nav-toggle"
         type="button"
@@ -76,7 +72,7 @@
         </li>
       </ul>
     </nav>
-    <main>
+    <main id="main" tabindex="-1">
       <h1>Luis Enrique Reyes</h1>
       <p>Frontend developer</p>
       <section id="projects">
@@ -86,6 +82,8 @@
             <img
               class="project-image"
               src="images/flag-game.png"
+              width="1720"
+              height="880"
               alt="Flag Game screenshot showing a flag and multiple-choice country answers"
             />
             <a
@@ -93,25 +91,32 @@
               href="https://flag-game-js.vercel.app"
               target="_blank"
               rel="noopener"
-              >Flag Game</a
+              >Flag Game<span class="visually-hidden">
+                (opens in new tab)</span
+              ></a
             >
-            <ul class="tech-stack">
+            <ul class="tech-stack" aria-label="Built with">
               <li>HTML</li>
               <li>CSS</li>
-              <li>Rest Countries API</li>
+              <li>JavaScript</li>
+              <li>REST Countries API</li>
             </ul>
             <p>Test your knowledge of international flags</p>
             <a
               href="https://flag-game-js.vercel.app"
               target="_blank"
               rel="noopener"
-              >Live Demo</a
+              >Live Demo<span class="visually-hidden">
+                of Flag Game (opens in new tab)</span
+              ></a
             >
             <a
               href="https://github.com/ler823/flag-game-js"
               target="_blank"
               rel="noopener"
-              >Source Code</a
+              >Source Code<span class="visually-hidden">
+                for Flag Game (opens in new tab)</span
+              ></a
             >
           </li>
         </ul>
@@ -133,8 +138,8 @@
         </p>
         <p>
           I recently graduated with a degree in Computer Science and I'm growing
-          toward full stack, learning Node.js and Express, SQL and MongoDB, and
-          Firebase and Supabase. I'm most interested in web and mobile
+          toward full stack, learning TypeScript, Node.js and Express, SQL and
+          MongoDB, and Supabase. I'm most interested in web and mobile
           development and UI/UX design, and I'm looking for an entry-level role
           where I can keep learning and build things people enjoy using.
         </p>
@@ -166,11 +171,11 @@
           <div class="skill-group">
             <h3>Currently learning</h3>
             <ul class="tech-stack">
+              <li>TypeScript</li>
               <li>Node.js</li>
               <li>Express</li>
               <li>SQL</li>
               <li>MongoDB</li>
-              <li>Firebase</li>
               <li>Supabase</li>
             </ul>
           </div>
@@ -185,19 +190,24 @@
         </p>
         <ul class="contact-links">
           <li>
-            <a href="mailto:luisereyes52@gmail.com">luisereyes52@gmail.com</a>
+            <a href="mailto:luisereyes52@gmail.com"
+              ><span class="visually-hidden">Email: </span
+              >luisereyes52@gmail.com</a
+            >
           </li>
           <li>
             <a
               href="https://www.linkedin.com/in/luis-enrique-reyes"
               target="_blank"
               rel="noopener"
-              >LinkedIn</a
+              >LinkedIn<span class="visually-hidden">
+                (opens in new tab)</span
+              ></a
             >
           </li>
           <li>
             <a href="https://github.com/ler823" target="_blank" rel="noopener"
-              >GitHub</a
+              >GitHub<span class="visually-hidden"> (opens in new tab)</span></a
             >
           </li>
         </ul>

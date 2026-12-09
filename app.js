@@ -1,6 +1,10 @@
 const nav = document.querySelector(".nav");
 const toggle = document.querySelector(".nav-toggle");
 
+function isOpen() {
+  return nav.classList.contains("open");
+}
+
 function setMenu(open) {
   nav.classList.toggle("open", open);
   toggle.setAttribute("aria-expanded", String(open));
@@ -8,16 +12,29 @@ function setMenu(open) {
 }
 
 toggle.addEventListener("click", () => {
-  setMenu(!nav.classList.contains("open"));
+  setMenu(!isOpen());
 });
 
-// Close the menu after picking a link, or with Escape
+// Close the menu after picking a link
 document.querySelectorAll(".nav-menu a").forEach((link) => {
   link.addEventListener("click", () => setMenu(false));
 });
 
+// Escape closes the menu and returns focus to the button
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") setMenu(false);
+  if (e.key === "Escape" && isOpen()) {
+    setMenu(false);
+    toggle.focus();
+  }
+});
+
+// Clicking outside the menu, or tabbing out of it, closes it
+document.addEventListener("click", (e) => {
+  if (isOpen() && !nav.contains(e.target)) setMenu(false);
+});
+
+nav.addEventListener("focusout", (e) => {
+  if (isOpen() && !nav.contains(e.relatedTarget)) setMenu(false);
 });
 
 // Keep the footer year current

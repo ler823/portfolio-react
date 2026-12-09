@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luis Enrique Reyes - Frontend Developer</title>
+    <meta
+      name="description"
+      content="Luis Enrique Reyes is a frontend developer who builds with HTML, CSS, JavaScript and React, with a focus on friendly, easy-to-use interfaces."
+    />
+    <link
+      rel="canonical"
+      href="https://portfolio-react-lyart-five.vercel.app/"
+    />
+    <meta name="theme-color" content="#1e4d2b" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231e4d2b'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='40' fill='%23fdf6c3'>L</text></svg>"
+    />
+
+    <!-- Link previews (LinkedIn, Slack, iMessage, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:url"
+      content="https://portfolio-react-lyart-five.vercel.app/"
+    />
+    <meta
+      property="og:title"
+      content="Luis Enrique Reyes - Frontend Developer"
+    />
+    <meta
+      property="og:description"
+      content="Frontend developer building friendly, easy-to-use interfaces with HTML, CSS, JavaScript and React."
+    />
+    <meta
+      property="og:image"
+      content="https://portfolio-react-lyart-five.vercel.app/images/flag-game.png"
+    />
+    <meta property="og:image:width" content="1720" />
+    <meta property="og:image:height" content="880" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ballet&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <nav class="nav">
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li>
+          <a href="#projects">Projects</a>
+        </li>
+        <li>
+          <a href="#about">About</a>
+        </li>
+        <li>
+          <a href="#skills">Skills</a>
+        </li>
+        <li>
+          <a href="#contact">Contact</a>
+        </li>
+      </ul>
+    </nav>
+    <main>
+      <h1>Luis Enrique Reyes</h1>
+      <p>Frontend developer</p>
+      <section id="projects">
+        <h2>Projects</h2>
+        <ul class="project-list">
+          <li class="project-card">
+            <img
+              class="project-image"
+              src="images/flag-game.png"
+              alt="Flag Game screenshot showing a flag and multiple-choice country answers"
+            />
+            <a
+              class="project-title"
+              href="https://flag-game-js.vercel.app"
+              target="_blank"
+              rel="noopener"
+              >Flag Game</a
+            >
+            <ul class="tech-stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Rest Countries API</li>
+            </ul>
+            <p>Test your knowledge of international flags</p>
+            <a
+              href="https://flag-game-js.vercel.app"
+              target="_blank"
+              rel="noopener"
+              >Live Demo</a
+            >
+            <a
+              href="https://github.com/ler823/flag-game-js"
+              target="_blank"
+              rel="noopener"
+              >Source Code</a
+            >
+          </li>
+        </ul>
+      </section>
+      <section id="about" class="about">
+        <h2>About</h2>
+        <p>
+          Before I wrote code, I spent years in restaurants. I started as a
+          busser, worked my way up to server and bartender, and eventually
+          stepped into management. Most of that time I was a server, and it
+          taught me what I still care about most: taking care of people.
+        </p>
+        <p>
+          That's what drew me to front-end development. The interface is where
+          software meets the person using it, and I want that moment to feel
+          easy. I build with HTML, CSS, JavaScript and React, and I sketch in
+          Figma first so I've thought through the experience before I write any
+          code.
+        </p>
+        <p>
+          I recently graduated with a degree in Computer Science and I'm growing
+          toward full stack, learning Node.js and Express, SQL and MongoDB, and
+          Firebase and Supabase. I'm most interested in web and mobile
+          development and UI/UX design, and I'm looking for an entry-level role
+          where I can keep learning and build things people enjoy using.
+        </p>
+      </section>
+      <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="tech-stack">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>Responsive design</li>
+              <li>Accessibility</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Design &amp; tools</h3>
+            <ul class="tech-stack">
+              <li>Figma</li>
+              <li>UI/UX design</li>
+              <li>Git &amp; GitHub</li>
+              <li>REST APIs</li>
+              <li>Vercel</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Currently learning</h3>
+            <ul class="tech-stack">
+              <li>Node.js</li>
+              <li>Express</li>
+              <li>SQL</li>
+              <li>MongoDB</li>
+              <li>Firebase</li>
+              <li>Supabase</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>
+          I'm looking for an entry-level frontend or full stack role. If you'd
+          like to work together, or just want to say hi, I'd love to hear from
+          you.
+        </p>
+        <ul class="contact-links">
+          <li>
+            <a href="mailto:luisereyes52@gmail.com">luisereyes52@gmail.com</a>
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/in/luis-enrique-reyes"
+              target="_blank"
+              rel="noopener"
+              >LinkedIn</a
+            >
+          </li>
+          <li>
+            <a href="https://github.com/ler823" target="_blank" rel="noopener"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>&copy; <span id="year">2026</span> Luis Enrique Reyes</p>
+    </footer>
+  </body>
+</html>

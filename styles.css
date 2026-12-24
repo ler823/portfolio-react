@@ -138,7 +138,9 @@ h1 {
   margin: 0;
   font-family: "Ballet", cursive;
   font-weight: 400;
-  font-size: clamp(3rem, 10vw, 6rem);
+  /* The name is about 7.7em wide: fill the space inside main's padding */
+  font-size: min(6rem, calc((100vw - 3rem) / 8));
+  white-space: nowrap;
   line-height: 1.1;
 }
 
@@ -162,7 +164,6 @@ h2 {
 
 .project-list {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
   gap: 1.5rem;
   margin: 0;
   padding: 0;
@@ -170,11 +171,8 @@ h2 {
 }
 
 .project-card {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 1.5rem;
+  display: grid;
+  overflow: hidden;
   background-color: var(--forest-light);
   border: 1px solid rgba(253, 246, 195, 0.15);
   border-radius: var(--radius);
@@ -189,26 +187,89 @@ h2 {
   box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }
 
-/* Screenshot bleeds to the card's top edges */
+.project-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background-color: var(--forest-dark);
+}
+
 .project-image {
   display: block;
-  width: calc(100% + 3rem);
-  max-width: none;
-  margin: -1.5rem -1.5rem 0.5rem;
+  width: 100%;
   height: auto;
-  border-radius: var(--radius) var(--radius) 0 0;
-  border-bottom: 1px solid rgba(253, 246, 195, 0.15);
+}
+
+.project-media--phone {
+  padding: 2rem 1.5rem;
+}
+
+/* Phone bezel; black blends with the recording's own black corners */
+.project-video {
+  display: block;
+  width: min(100%, 256px);
+  height: auto;
+  background: #000;
+  border: 8px solid #000;
+  border-radius: 38px;
+  box-shadow:
+    0 0 0 1px rgba(253, 246, 195, 0.25),
+    0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+.video-toggle {
+  min-height: 44px;
+  margin-top: 1.25rem;
+  padding: 0.4rem 1.1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  color: var(--pale-yellow);
+  background: none;
+  border: 1px solid var(--pale-yellow);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.video-toggle:hover,
+.video-toggle:focus-visible {
+  background-color: var(--pale-yellow);
+  color: var(--forest);
+}
+
+.project-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  align-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+}
+
+/* Side by side on wider screens, with the media alternating sides */
+@media (min-width: 720px) {
+  .project-card {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .project-card:nth-child(even) .project-media {
+    order: 1;
+  }
+
+  .project-body {
+    padding: 2rem;
+  }
 }
 
 /* Title link spans the full width */
 .project-title {
   flex-basis: 100%;
+  margin: 0;
   font-size: 1.35rem;
   font-weight: 600;
   text-decoration: none;
 }
 
-.project-card > p {
+.project-body > p {
   flex-basis: 100%;
   margin: 0;
   color: var(--pale-yellow-dim);
@@ -232,7 +293,7 @@ h2 {
 }
 
 /* Live Demo / Source Code links */
-.project-card > a:not(.project-title) {
+.project-body > a:not(.project-title) {
   margin-top: 0.5rem;
   padding: 0.4rem 0.9rem;
   font-size: 0.9rem;
@@ -244,8 +305,8 @@ h2 {
     color 0.2s ease;
 }
 
-.project-card > a:not(.project-title):hover,
-.project-card > a:not(.project-title):focus-visible {
+.project-body > a:not(.project-title):hover,
+.project-body > a:not(.project-title):focus-visible {
   background-color: var(--pale-yellow);
   color: var(--forest);
 }

@@ -39,3 +39,25 @@ nav.addEventListener("focusout", (e) => {
 
 // Keep the footer year current
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Project video: pause/play button, and no autoplay for reduced motion
+const video = document.querySelector(".project-video");
+const videoToggle = document.querySelector(".video-toggle");
+
+function updateVideoToggle() {
+  videoToggle.firstChild.textContent = video.paused ? "Play" : "Pause";
+}
+
+if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  video.removeAttribute("autoplay");
+  video.pause();
+}
+
+video.addEventListener("play", updateVideoToggle);
+video.addEventListener("pause", updateVideoToggle);
+videoToggle.addEventListener("click", () => {
+  if (video.paused) video.play();
+  else video.pause();
+});
+updateVideoToggle();
+videoToggle.hidden = false;

@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Luis Enrique Reyes - Frontend Developer</title>
+    <title>Luis Enrique Reyes - Software Developer</title>
     <meta
       name="description"
-      content="Luis Enrique Reyes is a frontend developer who builds with HTML, CSS, JavaScript and React, with a focus on friendly, easy-to-use interfaces."
+      content="Luis Enrique Reyes is a software developer building web and mobile applications with React, React Native, TypeScript and Postgres. Computer Science graduate, Cal State Long Beach."
     />
     <link rel="canonical" href="https://www.luisreyes.dev/" />
     <meta name="theme-color" content="#1e4d2b" />
@@ -20,11 +20,11 @@
     <meta property="og:url" content="https://www.luisreyes.dev/" />
     <meta
       property="og:title"
-      content="Luis Enrique Reyes - Frontend Developer"
+      content="Luis Enrique Reyes - Software Developer"
     />
     <meta
       property="og:description"
-      content="Frontend developer building friendly, easy-to-use interfaces with HTML, CSS, JavaScript and React."
+      content="Web and mobile developer. React, React Native, TypeScript, Postgres. Computer Science graduate, Cal State Long Beach. Open to entry-level roles."
     />
     <meta
       property="og:image"
@@ -34,7 +34,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Luis Enrique Reyes, Frontend Developer. Building friendly, easy-to-use interfaces. luisreyes.dev"
+      content="Luis Enrique Reyes, Software Developer. Web and mobile applications. luisreyes.dev"
     />
     <meta name="twitter:card" content="summary_large_image" />
     <link
@@ -78,74 +78,113 @@
     </nav>
     <main id="main" tabindex="-1">
       <h1>Luis Enrique Reyes</h1>
-      <p>Frontend developer</p>
+      <p>Web and mobile developer</p>
       <section id="projects">
         <h2>Projects</h2>
         <ul class="project-list">
           <li class="project-card">
-            <img
-              class="project-image"
-              src="images/flag-game.png"
-              width="1720"
-              height="880"
-              alt="Flag Game screenshot showing a flag and multiple-choice country answers"
-            />
-            <a
-              class="project-title"
-              href="https://flag-game-js.vercel.app"
-              target="_blank"
-              rel="noopener"
-              >Flag Game<span class="visually-hidden">
-                (opens in new tab)</span
-              ></a
-            >
-            <ul class="tech-stack" aria-label="Built with">
-              <li>HTML</li>
-              <li>CSS</li>
-              <li>JavaScript</li>
-              <li>REST Countries API</li>
-            </ul>
-            <p>Test your knowledge of international flags</p>
-            <a
-              href="https://flag-game-js.vercel.app"
-              target="_blank"
-              rel="noopener"
-              >Live Demo<span class="visually-hidden">
-                of Flag Game (opens in new tab)</span
-              ></a
-            >
-            <a
-              href="https://github.com/ler823/flag-game-js"
-              target="_blank"
-              rel="noopener"
-              >Source Code<span class="visually-hidden">
-                for Flag Game (opens in new tab)</span
-              ></a
-            >
+            <div class="project-media project-media--phone">
+              <video
+                class="project-video"
+                src="videos/charted.mp4"
+                poster="images/charted-poster.jpg"
+                width="414"
+                height="900"
+                loop
+                muted
+                playsinline
+                autoplay
+                aria-label="Screen recording of Charted: dropping a pin on the map, saving it with a note, then filtering pins by tag"
+              ></video>
+              <button class="video-toggle" type="button" hidden>
+                Pause<span class="visually-hidden"> Charted video</span>
+              </button>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Charted</h3>
+              <ul class="tech-stack" aria-label="Built with">
+                <li>React Native</li>
+                <li>TypeScript</li>
+                <li>Expo</li>
+                <li>Supabase</li>
+                <li>Postgres</li>
+              </ul>
+              <p>
+                Save the places you love and see where your friends have been
+              </p>
+            </div>
+          </li>
+          <li class="project-card">
+            <div class="project-media">
+              <img
+                class="project-image"
+                src="images/flag-game.png"
+                width="1720"
+                height="880"
+                alt="Flag Game screenshot showing a flag and multiple-choice country answers"
+              />
+            </div>
+            <div class="project-body">
+              <a
+                class="project-title"
+                href="https://flag-game-js.vercel.app"
+                target="_blank"
+                rel="noopener"
+                >Flag Game<span class="visually-hidden">
+                  (opens in new tab)</span
+                ></a
+              >
+              <ul class="tech-stack" aria-label="Built with">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>REST Countries API</li>
+              </ul>
+              <p>Test your knowledge of international flags</p>
+              <a
+                href="https://flag-game-js.vercel.app"
+                target="_blank"
+                rel="noopener"
+                >Live Demo<span class="visually-hidden">
+                  of Flag Game (opens in new tab)</span
+                ></a
+              >
+              <a
+                href="https://github.com/ler823/flag-game-js"
+                target="_blank"
+                rel="noopener"
+                >Source Code<span class="visually-hidden">
+                  for Flag Game (opens in new tab)</span
+                ></a
+              >
+            </div>
           </li>
         </ul>
       </section>
       <section id="about" class="about">
         <h2>About</h2>
         <p>
-          Before I wrote code, I spent years in restaurants. I started as a
-          busser, worked my way up to server and bartender, and eventually
-          stepped into management. Most of that time I was a server, and it
-          taught me what I still care about most: taking care of people.
+          I'm a software developer and a 2026 Computer Science graduate of Cal
+          State Long Beach, where I finished summa cum laude. I build web and
+          mobile applications — most recently Charted, a React Native app in
+          TypeScript with a Supabase Postgres backend, where I led a four-person
+          team and shipped the social features end to end.
         </p>
         <p>
-          That's what drew me to front-end development. The interface is where
-          software meets the person using it, and I want that moment to feel
-          easy. I build with HTML, CSS, JavaScript and React, and I sketch in
-          Figma first so I've thought through the experience before I write any
-          code.
+          Before this I spent eight years in restaurants, starting as a busser
+          and finishing as a front-of-house manager supervising a team of ten. I
+          ran fifty-plus private events as the client's main point of contact,
+          from the first call through to service. It isn't a software
+          background, but it taught me to own something end to end, work out
+          what people actually need rather than what they first ask for, and
+          stay calm when things go wrong in the middle of service.
         </p>
         <p>
-          I recently graduated with a degree in Computer Science and I'm growing
-          toward full stack, learning TypeScript, Node.js and Express, SQL and
-          MongoDB, and Supabase. I'm most interested in web and mobile
-          development and UI/UX design, and I'm looking for an entry-level role
-          where I can keep learning and build things people enjoy using.
+          I work mostly in JavaScript and TypeScript with React, design in Figma
+          before I write code, and build for accessibility by default — Flag
+          Game is fully keyboard and screen-reader navigable. I'm looking for an
+          entry-level role building web or mobile products, and I'd like to hear
+          from you.
         </p>
       </section>
       <section id="skills" class="skills">
@@ -157,9 +196,20 @@
               <li>HTML</li>
               <li>CSS</li>
               <li>JavaScript</li>
+              <li>TypeScript</li>
               <li>React</li>
+              <li>React Native</li>
               <li>Responsive design</li>
               <li>Accessibility</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; data</h3>
+            <ul class="tech-stack">
+              <li>Supabase</li>
+              <li>Postgres</li>
+              <li>SQL</li>
+              <li>REST APIs</li>
             </ul>
           </div>
           <div class="skill-group">
@@ -168,19 +218,7 @@
               <li>Figma</li>
               <li>UI/UX design</li>
               <li>Git &amp; GitHub</li>
-              <li>REST APIs</li>
               <li>Vercel</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Currently learning</h3>
-            <ul class="tech-stack">
-              <li>TypeScript</li>
-              <li>Node.js</li>
-              <li>Express</li>
-              <li>SQL</li>
-              <li>MongoDB</li>
-              <li>Supabase</li>
             </ul>
           </div>
         </div>

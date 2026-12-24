@@ -144,9 +144,21 @@ h1 {
   line-height: 1.1;
 }
 
-h1 + p {
-  margin-top: 0.25rem;
+.intro {
+  max-width: 36rem;
+  margin-top: 1.5rem;
+  font-size: clamp(1.1rem, 2.5vw, 1.25rem);
   color: var(--pale-yellow-dim);
+}
+
+.intro p {
+  margin: 0 0 0.75rem;
+  text-wrap: balance;
+}
+
+.intro strong {
+  font-weight: 600;
+  color: var(--pale-yellow);
 }
 
 h2 {
